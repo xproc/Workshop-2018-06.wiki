@@ -13,6 +13,8 @@ Confirmed attendees:
 * Gerrit Imsieke
 * Norman Walsh
 * Erik Siegel
+* Geert Bormans
+* Ari Nordström
 
 
 # Agenda subjects proposals
