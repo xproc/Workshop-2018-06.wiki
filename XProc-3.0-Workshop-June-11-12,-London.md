@@ -6,7 +6,7 @@ This workshop will be held at Marklogic headquarters, London, Lothbury 41. The n
 
 We'll start Monday morning at 10:00. Meeting times and other practical arrangements will be discussed then. 
 
-The workshop is open to everyone interested. Just put your name on the list below (or send a mail to erik@xatapult.nl and I'll do it for you).
+The workshop is open to everyone interested. Just put your name on the list below (or send a mail to erik@xatapult.nl and I'll do it for you) **on or before Thursday, 7 June**. 
 
 Confirmed attendees:
 * Achim Berndzen
@@ -18,6 +18,7 @@ Confirmed attendees:
 * David Maus
 * Matthieu Ricaud-Dussarget (Monday only)
 
+I don't really know what the security protocols are like at the MarkLogic building in London, I've never been, but I imagine that you'll need a photo ID to confirm your identity.
 
 # Agenda subjects proposals
 
