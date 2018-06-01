@@ -15,6 +15,7 @@ Confirmed attendees:
 * Erik Siegel
 * Geert Bormans
 * Ari Nordström
+* David Maus
 
 
 # Agenda subjects proposals
