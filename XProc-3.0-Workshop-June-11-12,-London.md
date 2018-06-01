@@ -16,6 +16,7 @@ Confirmed attendees:
 * Geert Bormans
 * Ari Nordström
 * David Maus
+* Matthieu Ricaud-Dussarget (Monday only)
 
 
 # Agenda subjects proposals
