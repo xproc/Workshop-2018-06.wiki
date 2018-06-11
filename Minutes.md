@@ -75,7 +75,15 @@ The latter proposal is consensus.
 
 ### RDF Graph as a document type
 
+See NW’s notes
+
 ### Character Maps
+
+See NW’s notes
+
+### Variables in the prologue
+
+See NW’s notes
 
 ### Step Library
 
