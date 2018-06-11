@@ -81,9 +81,15 @@ See NW’s notes
 
 See NW’s notes
 
-### Variables in the prologue
+### Variables everywhere
 
 See NW’s notes
+
+### Import mechanism
+
+See NW’s notes
+
+`p:library` 
 
 ### Step Library
 
