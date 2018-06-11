@@ -67,7 +67,11 @@ Name it `p:json()`. Preliminary consensus, dissenting opinion by AB who’d pref
 
 In addition, `p:cast-content-type` should be able to turn JSON to the XML representation that `fn:json-to-xml` would produce.
 
-AB: Do we specify for `p:inline`: If content type is `text/json`, then an inlined `{p:json(.)}` item will be returned as a JSON document if . is a JSON document. Or create a step `p:json-document` that accepts an item as the `json` option and outputs a JSON document. (See NW’s notes and [`fn:json-to-xml()`](https://www.w3.org/TR/xpath-functions-31/#func-json-to-xml) for the `parameters` option.)
+AB: Do we specify for `p:inline`: If content type is `text/json`, then an inlined `{p:json(.)}` item will be returned as a JSON document if . is a JSON document. 
+
+Or create a step `p:json-document` that accepts an item as the `json` option and outputs a JSON document. (See NW’s notes and [`fn:json-to-xml()`](https://www.w3.org/TR/xpath-functions-31/#func-json-to-xml) for the `parameters` option.)
+
+The latter proposal is consensus.
 
 ### RDF Graph as a document type
 
