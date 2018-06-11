@@ -49,11 +49,24 @@ If a step, as per its signature, expects a map from QName to anything, this func
 Consensus on `p:force-qname-keys()` as described here.
 
 
+#### content-type attribute
 
+https://github.com/xproc/3.0-specification/issues/385
 
-#### Serialization properties
+Consensus
 
 ### JSON
+
+cast-content-type should be able to turn JSON to the XML representation that `fn:json-to-xml` would produce
+
+Can be stored into a variable when `fn:parse-json` is applied.
+
+But returns empty node when accessed as a document. Use `p:json($doc)` to access them (AB’s proposal), or let maps (and other items) flow through a pipeline (NW’s preference, for bettere ease of use).
+
+
+
+
+
 
 ### RDF Graph as a document type
 
