@@ -18,6 +18,7 @@ Confirmed attendees:
 * David Maus
 * Matthieu Ricaud-Dussarget (Monday only)
 * Jirka Kosek (part of Monday only)
+* José Sanchez 
 
 I don't really know what the security protocols are like at the MarkLogic building in London, I've never been, but I imagine that you'll need a photo ID to confirm your identity.
 
