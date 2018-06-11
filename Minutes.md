@@ -57,16 +57,17 @@ Consensus
 
 ### JSON
 
-cast-content-type should be able to turn JSON to the XML representation that `fn:json-to-xml` would produce
+https://github.com/xproc/3.0-specification/issues/392
 
 Can be stored into a variable when `fn:parse-json` is applied.
 
-But returns empty node when accessed as a document. Use `p:json($doc)` to access them (AB’s proposal), or let maps (and other items) flow through a pipeline (NW’s preference, for bettere ease of use).
+But returns empty node when accessed as a document. Use `p:json($doc)` to access them (AB’s proposal), or let maps (and other items) flow through a pipeline (NW’s preference, for better ease of use).
 
+Name it `p:json()`. Preliminary consensus, dissenting opinion by AB who’d prefer `p:get-json()`.
 
+In addition, `p:cast-content-type` should be able to turn JSON to the XML representation that `fn:json-to-xml` would produce.
 
-
-
+AB: Do we specify for `p:inline`: If content type is `text/json`, then an inlined `{p:json(.)}` item will be returned as a JSON document if . is a JSON document. Or create a step `p:json-document` that accepts an item as the `json` option and outputs a JSON document. (See NW’s notes and [`fn:json-to-xml()`](https://www.w3.org/TR/xpath-functions-31/#func-json-to-xml) for the `parameters` option.)
 
 ### RDF Graph as a document type
 
