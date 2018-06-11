@@ -105,6 +105,8 @@ Do we really need to disallow `required="true"` when `tunnel="true"`? Yes, in or
 
 Given the complexity and the fact that you can stuff the many options into a map, you can (and have to) pass the map to every invocation on the stack. Additions in between can be done by `map:merge()`.
 
+Tunneling deferred to 3.1 if it’s still desirable.
+
 ### Step Library
 
 
