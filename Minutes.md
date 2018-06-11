@@ -97,7 +97,17 @@ See NW’s notes
 
 See individual status/label changes and comments
 
+##### Tunneling
+
+https://github.com/xproc/3.0-specification/issues/291
+
+Do we really need to disallow `required="true"` when `tunnel="true"`? Yes, in order to be able to carry out static analysis.
+
+Given the complexity and the fact that you can stuff the many options into a map, you can (and have to) pass the map to every invocation on the stack. Additions in between can be done by `map:merge()`.
+
 ### Step Library
+
+
 
 #### Validation
 
