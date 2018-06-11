@@ -42,9 +42,11 @@ Use `map(*)`, silently ignore any keys but string (with or without colon, no bin
 
 GI: Introduce a function `p:simple-map()` that will convert colonized strings into QNames and pass non-colonized string unaltered
 
-NW: This should be done by the processor automatically. There will be an official function, JK proposes `p:infer-qnames()`, NW proposes `p:force-qname-keys()`. This function will drop any non-string/non-QName key and make QNames of strings, using in-scope bindings.
+NW: This should be done by the processor automatically. There will be an official function, JK proposes `p:infer-qnames()`, NW proposes `p:force-qname-keys()`. This function will drop any non-string/non-QName key and make QNames of strings, using in-scope bindings. It will raise errors on colonized strings and raise an error if there is no binding in scope for a thing that looks like a prefix.
 
-If a step, as per its signature, expexts a map from QName to anything, this function will be applied to any supplied option. 
+If a step, as per its signature, expects a map from QName to anything, this function will be applied to any supplied option. 
+
+
 
 
 #### Serialization properties
