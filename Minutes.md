@@ -89,15 +89,18 @@ See NW’s notes
 
 See NW’s notes
 
-`p:library` 
+### Test suit
+
+See NW’s notes
+
+### Review issues list
+
+See individual status/label changes and comments
 
 ### Step Library
 
 #### Validation
 
-### Test suite
-
-### Review issues list
 
 ### Next meeting(s)
 
