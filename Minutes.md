@@ -107,6 +107,33 @@ Given the complexity and the fact that you can stuff the many options into a map
 
 Tunneling deferred to 3.1 if it’s still desirable.
 
+### Globbing
+
+See discussion on https://github.com/xproc/3.0-specification/issues/325
+
+Globbing on p:load, p:document and p:http-request.
+Globbing incompatible with URLs
+
+#### p.directory-listing
+
+include-filter, exclude-filter match URIs relative to the base dir. 
+
+Sequences of xs:strings (no parsing of space-separated strings necessary)
+
+All URIs that are matched against will start with a slash, all directories end with a slash
+
+Include first, then exclude
+
+Add boolean recursive option.
+
+Have another step `<p:load-directory-list>` that returns the matching documents as a sequence.
+
+Do away with globbing.
+
+
+
+The relativ
+
 ### Step Library
 
 
