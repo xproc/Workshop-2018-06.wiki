@@ -192,10 +192,12 @@ Sept. 5/6, probably Leipzig
 
 ### Goals/Timeline for delivery
 
-Core spec finished by then.
+Core spec finished by then. [List of open core step issues](https://github.com/xproc/3.0-specification/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3Aconsensus-reached+-label%3Adeferred-to-4.0+-label%3Aduplicate+-label%3Ablocked+)
 
 AB tries to implement the core spec in Morgana by then
 
 Phone conferences every 2 weeks. Next on June 28. [Hangout link](https://hangouts.google.com/hangouts/_/calendar/bm9ybWFud2Fsc2hAZ21haWwuY29t.52n8sh0uqt10h57hvp7rkljbge?authuser=0)
+
+Discuss step library (including validation) in Sept.
 
 
