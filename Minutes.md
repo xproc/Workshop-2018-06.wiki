@@ -188,4 +188,14 @@ Normally as binary, but maybe provide [a parameter to `p:load`](https://github.c
 
 ### Next meeting(s)
 
-#### Goals/Timeline for delivery
+Sept. 5/6, probably Leipzig
+
+### Goals/Timeline for delivery
+
+Core spec finished by then.
+
+AB tries to implement the core spec in Morgana by then
+
+Phone conferences every 2 weeks. Next on June 28. [Hangout link](https://maps.google.com/maps?hl=en&q=Google%20hangouts&source=calendar)
+
+
