@@ -111,7 +111,7 @@ Tunneling deferred to 3.1 if it’s still desirable.
 
 See discussion on https://github.com/xproc/3.0-specification/issues/325
 
-Globbing on p:load, p:document and p:http-request.
+Globbing on p:load, p:document and p:http-request?
 Globbing incompatible with URLs
 
 #### p.directory-listing
@@ -130,9 +130,6 @@ Have another step `<p:load-directory-list>` that returns the matching documents 
 
 Do away with globbing.
 
-
-
-The relativ
 
 ### Step Library
 
