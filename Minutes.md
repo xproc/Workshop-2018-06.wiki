@@ -11,6 +11,8 @@
 * MR – Matthieu Ricaud-Dussarget (Mo)
 * NW – Norman Walsh
 
+Kindly hosted by MarkLogic’s UK office. Special thanks to Lorraine Bylett.
+
 ## Monday June 11
 
 (with additions made on Tuesday June 12)
