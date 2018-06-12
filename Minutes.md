@@ -2,15 +2,18 @@
 
 * AB – Achim Berndzen
 * AN – Ari Nordström
-* DM – David Maus
+* DM – David Maus (Mo)
 * ES – Erik Siegel
 * GB – Geert Bormans
 * GI – Gerrit Imsieke
-* JK – Jirka Kosek 
+* JK – Jirka Kosek  (Mo)
 * JS – Jorge Sanchez
-* MR – Matthieu Ricaud-Dussarget
+* MR – Matthieu Ricaud-Dussarget (Mo)
+* NW – Norman Walsh
 
 ## Monday June 11
+
+(with additions made on Tuesday June 12)
 
 ### Status
 
@@ -111,6 +114,8 @@ Do we really need to disallow `required="true"` when `tunnel="true"`? Yes, in or
 Given the complexity and the fact that you can stuff the many options into a map, you can (and have to) pass the map to every invocation on the stack. Additions in between can be done by `map:merge()`.
 
 Tunneling deferred to 3.1 if it’s still desirable.
+
+## Tuesday June 12
 
 ### Globbing
 
