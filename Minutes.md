@@ -77,6 +77,11 @@ The latter proposal is consensus.
 
 See NW’s notes
 
+Use `p:cast-content-type` to normalize any RDF input to `application/rdf+xml` (encourage implementors to normalize to Jena’s normalized XML format).
+
+SPARQL steps should be specified in a separate spec as optional steps, but with the `p` namespace prefix.
+
+
 ### Character Maps
 
 See NW’s notes
@@ -89,7 +94,7 @@ See NW’s notes
 
 See NW’s notes
 
-### Test suit
+### Test suite
 
 See NW’s notes
 
@@ -130,12 +135,41 @@ Have another step `<p:load-directory-list>` that returns the matching documents 
 
 Do away with globbing.
 
+See NW’s notes
+
+##### Same approach for `p:unarchive` (or unzip)?
+
+See https://github.com/xproc/steps/issues/4
+
+Harmonize Martin’s proposal with the filtering options described above and with Achim’s proposal in http://markupuk.org/webhelp/#ar10s03.html
+
+Some of the proposed parameters should become options (list-only for ex.)
+
+Zip is the only required format.
+
+`list-only`: result port will be empty, manifest is a `c:directory-list` that can be used as a manifest for archiving the data again.
+
+### XPath expressions in options
+
+For options declared as XPathExpression, or XSLTMatchPattern, and for options of type `map()` or `array()`
 
 ### Step Library
 
 
 
 #### Validation
+
+Look at MR’s [unified report format](https://github.com/xproc/3.0-specification/issues/397) later.
+
+All should have a report port.
+
+GI: Dual output formats, SVRL and `c:errors`, served us well so far. Ideally attach a `@xpath` attribute to `c:errors/c:error` (le-tex to submit their Jing patch to jing-trang).
+
+No generic/universal validation step yet. Possibly write one in XProc, also for validating according to the `xml-model` PIs.
+
+#### Standard Library
+
+Eventually agree on standard library steps written in XProc (not in the p namespace) and ship it with the processors.
 
 
 ### Next meeting(s)
