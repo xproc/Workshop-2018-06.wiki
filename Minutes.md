@@ -171,6 +171,15 @@ No generic/universal validation step yet. Possibly write one in XProc, also for 
 
 Eventually agree on standard library steps written in XProc (not in the p namespace) and ship it with the processors.
 
+#### Text value templates
+
+Missing: Create maps from TVTs that result in JSON: https://github.com/xproc/3.0-specification/issues/398
+
+##### Reading HTML
+
+Normally as binary, but maybe provide [a parameter to `p:load`](https://github.com/xproc/3.0-specification/issues/400). Otherwise, `p:cast-content-type` to application/xhtml+xml.
+
+
 
 ### Next meeting(s)
 
