@@ -196,6 +196,6 @@ Core spec finished by then.
 
 AB tries to implement the core spec in Morgana by then
 
-Phone conferences every 2 weeks. Next on June 28. [Hangout link](https://maps.google.com/maps?hl=en&q=Google%20hangouts&source=calendar)
+Phone conferences every 2 weeks. Next on June 28. [Hangout link](https://hangouts.google.com/hangouts/_/calendar/bm9ybWFud2Fsc2hAZ21haWwuY29t.52n8sh0uqt10h57hvp7rkljbge?authuser=0)
 
 
